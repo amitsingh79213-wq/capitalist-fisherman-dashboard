@@ -1,0 +1,7 @@
+streamlit>=1.21.0
+fastapi
+uvicorn[standard]
+pandas
+numpy
+plotly
+python-dotenv
